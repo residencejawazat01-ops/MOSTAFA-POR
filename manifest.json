@@ -1,0 +1,16 @@
+{
+  "name": "Mostafa Mahmoud — Front Office Supervisor",
+  "short_name": "Mostafa Mahmoud",
+  "description": "Cinematic hospitality portfolio of Mostafa Mahmoud, Front Office Supervisor specializing in hospitality operations and technology.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#05070c",
+  "theme_color": "#0a0e17",
+  "orientation": "portrait-primary",
+  "icons": [
+    { "src": "assets/icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "assets/icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "assets/icons/icon-180.png", "sizes": "180x180", "type": "image/png" }
+  ]
+}
